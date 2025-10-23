@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<title>Blog Pribadi Nur Azizah</title>
+	<style>
+		tr: {
+	background-color: #e1ecf7
+
+		}
+	</style>
+</head>
+<style></style>
+<body>
+ 
+	<h1>Selamat Datang di Blog Saya</h1>
+ 
+	<p>Halo! Nama saya <strong>Nur Azizah</strong>.
+	Saya seorang mahasiswa di <em>Universitas Negeri Surabaya</em> 
+    yang senang belaajaar dan mencoba pengalaman baru. 
+    Saya suka makan udang jenis-jenis udang seperti udang keju dan sop udang</p>
+ 
+	<h2>Tentang Saya</h2>
+	<p>Saya mahasiswa jurusan <strong>kurikulum dan Teknologi Pendidikan </strong> dan memiliki minat dalam dunia pendidikan, literasi, dan teknologi pembelajaran.</p>
+ 
+	<center><img src="foto-siswa.jpg" alt="Foto siswa" width="200"></center>
+ 
+
+    <h1>Hal yang kusuka</h1>
+    <p>Aku suka dan antusias dalam kegiatan Jurnalistik</p>
+    <img src="foto-siswa1.jpg" alt="foto-siswa2.jpg" width="300">
+    <img src="foto-siswa2.jpg" alt="Foto siswa" width="350">
+	<hr>
+    	<h2>Artikel Terbaru</h2>
+	<ul>
+    	<li><a href="#">Tips Belajar Menyenangkan di Kelas</a></li>
+    	<li><a href="#">Cara Membuat Media Pembelajaran Digital</a></li>
+    	<li><a href="#">Refleksi Mengajar Semester Ini</a></li>
+	</ul>
+    	<h2>Kontak Saya</h2>
+	<p>Email: <a href="nuraz36124@gmail.com">nuraz36124@gmail.com</a></p>
+	<p>Instagram: <a href="https://instagram.com/zizaboo" target="_blank">@zizaboo</a></p>
+
+	<p><small>&copy; 2025 Blog Guru - Dibuat dengan HTML Dasar</small></p>
+
+</body>
+<h2 onclick="this.innerHTML='Ooops!'">Click on this text!</h2>
+
+
+<p>Please input a number between 1 and 20:</p>
+
+<input id="numb">
+
+<button type="button" onclick="myFunction()">Submit</button>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  // Get the value of the input field with id="numb"
+  let x = document.getElementById("numb").value;
+  // If x is Not a Number or less than one or greater than 10
+  let text;
+  if (isNaN(x) || x < 1 || x > 20) {
+    text = "Input not valid";
+  } else {
+    text = "Input OK";
+  }
+  document.getElementById("demo").innerHTML = text;
+}
+</script>
+
+
+</html>
+
